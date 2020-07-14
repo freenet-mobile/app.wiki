@@ -1,3 +1,5 @@
+This is a preliminary page describing the steps to build the application on your own.
+
 # Necessary tools
 
 To build the application yourself you should follow these steps:
