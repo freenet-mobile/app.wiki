@@ -1,0 +1,51 @@
+# Setup
+
+Here's how we require a fred version (gradle):
+
+    implementation 'com.github.desyncr:fred:1485.2m'
+
+This is obtain from jitpack (https://jitpack.io/#desyncr/fred):
+
+    repositories {
+         ...
+         maven { url 'https://jitpack.io' }
+     }
+
+
+# Steps to upgrade
+
+First create a new branch from master:
+
+    git checkout master
+    git pull
+    git checkout -b 1486m
+
+The naming schema is to use the new release version (in this example: 1486) with "m" as suffix (for mobile). So, if the new release is 1495, the branch name will be "1495m".
+
+Some changes need to be cherry-picked:
+
+    git cherry-pick d1fe521f3ff5c0e955c2e3ea6e51e0eccf12b3c8
+
+These changes are needed for fred to work on a non-JVM VM.
+
+You can inspect the changes [here](https://github.com/desyncr/fred/commit/d1fe521f3ff5c0e955c2e3ea6e51e0eccf12b3c8).
+ 
+Once you ran the tests with ./gradlew test you should be able to tag and build on jitpack:
+
+    git tag -s 1486.1m -m "1486.1m"
+
+Tag naming schema is similar to branch naming except it uses the release version (in this case 1486) with a dot (".") as separator and "1m" as suffix. "m" is for mobile and is static and the number refers to the build # (in case you have to build multiple times for different reasons. In such case you'll have "1486.2m", "1486.3m", "1486.4m" and so on.
+
+Once you push the tag with:
+
+    git push --tags
+
+You'll see the release on:
+
+    https://github.com/desyncr/fred/releases
+
+And jitpack should be pick it up in minutes:
+
+    https://jitpack.io/com/github/desyncr/fred/1486.1m/build.log
+
+When the build passes you'll be able to update the dependencies on gradle.
