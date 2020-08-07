@@ -16,3 +16,6 @@ Currently we support the following architectures:
 * armeabi-v7a: https://github.com/java-native-access/jna/blob/master/dist/android-armv7.jar
 * x86: https://github.com/java-native-access/jna/blob/master/dist/android-x86.jar
 * x86_64: https://github.com/java-native-access/jna/blob/master/dist/android-x86-64.jar
+
+
+The jars referenced above contains the *.so files needed. Extract and put them under app/libs.
