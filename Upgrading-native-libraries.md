@@ -12,7 +12,7 @@ Next you'll have to put them on the corresponding architecture directory under:
 
 Currently we support the following architectures:
 
-* arm64-v8a
-* armeabi-v7a
-* x86
-* x86_64
+* arm64-v8a: https://github.com/java-native-access/jna/blob/master/dist/android-aarch64.jar
+* armeabi-v7a: https://github.com/java-native-access/jna/blob/master/dist/android-armv7.jar
+* x86: https://github.com/java-native-access/jna/blob/master/dist/android-x86.jar
+* x86_64: https://github.com/java-native-access/jna/blob/master/dist/android-x86-64.jar
