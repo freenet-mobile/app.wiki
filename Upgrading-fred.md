@@ -1,3 +1,7 @@
+This document shows how to upgrade the fred version that is bundled with the application.
+
+Fred (Freenet REference Daemon) makes possible to connect to Freenet. It's developed [here](github.com/freenet/fred).
+
 # Setup
 
 Here's how we require a fred version (gradle):
