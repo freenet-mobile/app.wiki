@@ -6,9 +6,9 @@ Fred (Freenet REference Daemon) makes possible to connect to Freenet. It's devel
 
 Here's how we require a fred version (gradle):
 
-    implementation 'com.github.desyncr:fred:1485.2m'
+    implementation 'com.github.freenet-mobile:fred:1486.1m'
 
-This is obtain from jitpack (https://jitpack.io/#desyncr/fred):
+This is obtained from jitpack (https://jitpack.io/#desyncr/fred):
 
     repositories {
          ...
@@ -32,7 +32,7 @@ Some changes need to be cherry-picked:
 
 These changes are needed for fred to work on a non-JVM VM.
 
-You can inspect the changes [here](https://github.com/desyncr/fred/commit/d1fe521f3ff5c0e955c2e3ea6e51e0eccf12b3c8).
+You can inspect the changes [here](https://github.com/freenet-mobile/fred/commit/d1fe521f3ff5c0e955c2e3ea6e51e0eccf12b3c8).
  
 Once you ran the tests with ./gradlew test you should be able to tag and build on jitpack:
 
@@ -46,10 +46,10 @@ Once you push the tag with:
 
 You'll see the release on:
 
-    https://github.com/desyncr/fred/releases
+    https://github.com/freenet-mobile/fred/releases
 
 And jitpack should be pick it up in minutes:
 
-    https://jitpack.io/com/github/desyncr/fred/1486.1m/build.log
+    https://jitpack.io/com/github/freenet-mobile/fred/1486.1m/build.log
 
 When the build passes you'll be able to update the dependencies on gradle.
