@@ -2,23 +2,29 @@ This document shows how to upgrade the fred version that is bundled with the app
 
 Fred (Freenet REference Daemon) makes possible to connect to Freenet. It's developed [here](https://github.com/freenet/fred).
 
+# Important
+
+The application can't require freenet/fred directly. So we packaged freenet/fred into freenet-mobile/fred.
+In the future we expect to be able to require directly from freenet/fred. 
+
 # Setup
 
-Here's how we require a fred version (gradle):
+Here's how the application requires a fred version (gradle):
 
     implementation 'com.github.freenet-mobile:fred:1486.1m'
 
-This is obtained from jitpack (https://jitpack.io/#desyncr/fred):
+This is obtained from jitpack (https://jitpack.io/#freenet-mobile/fred):
 
     repositories {
          ...
          maven { url 'https://jitpack.io' }
      }
 
+So, before anything we need to go to freenet-mobile/fred and pull in the changes from freenet/fred.
 
 # Steps to upgrade
 
-First create a new branch from master:
+First, move to freenet-mobile/fred repository and create a new branch from master:
 
     git checkout master
     git pull
@@ -52,4 +58,4 @@ And jitpack should be pick it up in minutes:
 
     https://jitpack.io/com/github/freenet-mobile/fred/1486.1m/build.log
 
-When the build passes you'll be able to update the dependencies on gradle.
+When the build passes you'll be able to update the dependencies on gradle, see Setup section.
