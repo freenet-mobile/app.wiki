@@ -22,19 +22,32 @@ This is obtained from jitpack (https://jitpack.io/#freenet-mobile/fred):
 
 So, before anything we need to go to freenet-mobile/fred and pull in the changes from freenet/fred.
 
+For this you'll need both freenet-mobile (obviously) and freenet/fred as remotes:
+
+    $ git remote -v
+    origin	git@github.com:freenet-mobile/fred.git (fetch)
+    origin	git@github.com:freenet-mobile/fred.git (push)
+    upstream	https://github.com/freenet/fred.git (fetch)
+    upstream	https://github.com/freenet/fred.git (push)
+
+
 # Steps to upgrade
 
 First, move to freenet-mobile/fred repository and create a new branch from master:
 
-    git checkout master
-    git pull
-    git checkout -b 1486m
+    $ git checkout master
+    $ git pull
+    $ git checkout -b 1486m
 
 The naming schema is to use the new release version (in this example: 1486) with "m" as suffix (for mobile). So, if the new release is 1495, the branch name will be "1495m".
 
+You'll need to pull the tagged release from upstream as follows:
+
+    $ git merge upstream build01489
+
 Some changes need to be cherry-picked:
 
-    git cherry-pick d1fe521f3ff5c0e955c2e3ea6e51e0eccf12b3c8
+    $ git cherry-pick d1fe521f3ff5c0e955c2e3ea6e51e0eccf12b3c8
 
 These changes are needed for fred to work on a non-JVM VM.
 
@@ -42,13 +55,13 @@ You can inspect the changes [here](https://github.com/freenet-mobile/fred/commit
  
 Once you ran the tests with ./gradlew test you should be able to tag and build on jitpack:
 
-    git tag -s 1486.1m -m "1486.1m"
+    $ git tag -s 1486.1m -m "1486.1m"
 
 Tag naming schema is similar to branch naming except it uses the release version (in this case 1486) with a dot (".") as separator and "1m" as suffix. "m" is for mobile and is static and the number refers to the build # (in case you have to build multiple times for different reasons. In such case you'll have "1486.2m", "1486.3m", "1486.4m" and so on.
 
 Once you push the tag with:
 
-    git push --tags
+    $ git push --tags
 
 You'll see the release on:
 
