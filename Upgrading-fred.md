@@ -43,6 +43,7 @@ The naming schema is to use the new release version (in this example: 1486) with
 
 You'll need to pull the tagged release from upstream as follows:
 
+    $ git fetch --all
     $ git merge upstream build01489
 
 Some changes need to be cherry-picked:
