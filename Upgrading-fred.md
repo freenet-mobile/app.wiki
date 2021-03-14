@@ -48,11 +48,12 @@ You'll need to pull the tagged release from upstream as follows:
 
 Some changes need to be cherry-picked:
 
-    $ git cherry-pick 84ec6936b0064eb5d1995b265fee7081c3ec1e0a
+    $ git cherry-pick 54d20249b2ee665def78411c465ae196f9dd7956
+    $ git cherry-pick 198f2d99e58bfc2c6e1291018b3c523bb7f53927
 
 These changes are needed for fred to work on a non-JVM VM.
 
-You can inspect the changes [here](https://github.com/freenet-mobile/fred/commit/84ec6936b0064eb5d1995b265fee7081c3ec1e0a).
+You can inspect the changes [here](https://github.com/freenet-mobile/fred/commit/84ec6936b0064eb5d1995b265fee7081c3ec1e0a) and [here](https://github.com/freenet-mobile/fred/commit/198f2d99e58bfc2c6e1291018b3c523bb7f53927)
  
 Run the tests with `./gradlew test` and everything should pass.
 
