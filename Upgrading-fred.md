@@ -54,7 +54,27 @@ These changes are needed for fred to work on a non-JVM VM.
 
 You can inspect the changes [here](https://github.com/freenet-mobile/fred/commit/84ec6936b0064eb5d1995b265fee7081c3ec1e0a).
  
-Ran the tests with `./gradlew test` and everything should pass.
+Run the tests with `./gradlew test` and everything should pass.
+
+Watch out!, some tests may fail randomly on some Linux distributions:
+```
+freenet.client.CodeTest > testSimpleRev FAILED
+     java.lang.NullPointerException at CodeTest.java:102
+ 
+freenet.client.CodeTest > testShifted FAILED
+     java.lang.NullPointerException at CodeTest.java:127
+ 
+freenet.client.CodeTest > testSimple FAILED
+     java.lang.NullPointerException at CodeTest.java:115
+Shutting down...
+ 
+949 tests completed, 3 failed
+ 
+> Task :test FAILED
+ 
+FAILURE: Build failed with an exception.
+```
+
 
 You should be able to tag and build on jitpack:
 
