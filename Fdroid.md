@@ -1,0 +1,2 @@
+- Metadata: https://gitlab.com/fdroid/fdroiddata/-/blob/master/metadata/org.freenetproject.mobile.yml
+- Check builds: https://monitor.f-droid.org/builds
